@@ -1,0 +1,26 @@
+{
+  "name": "quote-persister",
+  "version": "1.0.0",
+  "description": "SQS consumer that persists scraped quotes to MongoDB",
+  "main": "dist/sqsConsumer.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/sqsConsumer.js",
+    "dev": "ts-node src/sqsConsumer.ts"
+  },
+  "keywords": ["sqs", "mongodb", "consumer"],
+  "author": "Tek Loon",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.1072.0",
+    "dotenv": "^17.4.2",
+    "mongodb": "^6.18.0",
+    "sqs-consumer": "^15.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
